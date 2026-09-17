@@ -39,7 +39,7 @@
     }
   },
   "scripts": {
-    "build": "tsc && node ../../node_modules/resolve-tspaths/dist/main.js",
+    "build": "node init && tsc && node ../../node_modules/resolve-tspaths/dist/main.js",
     "clean": "rm -rf dist types tsconfig.tsbuildinfo",
     "docs": "typedoc",
     "lint": "eslint \"**/*.{ts,tsx}\" && prettier --check \"**/*.{ts,tsx}\"",
@@ -120,6 +120,6 @@
     "tsx": "^4.7.1",
     "typescript": "^5.2.2",
     "viem": "2.33.0",
-    "vitest": "^3.2.7"
+    "vitest": "^4.1.11"
   }
 }
